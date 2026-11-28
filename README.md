@@ -2,28 +2,18 @@
 
 Randomized Warzone/WorldEdit supply-drop events for the Mira ecosystem.
 
-The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
-
 ## Downloads and compatibility
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraAirdrops_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Airdrops/releases/download/dev-1.18.2/MiraAirdrops_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not published | [Check releases](https://github.com/FiveSOCE/Mira-Airdrops/releases) |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Airdrops/releases) |
 
-Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
+**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+
+**Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Airdrops/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Airdrops) · [All releases](https://github.com/FiveSOCE/Mira-Airdrops/releases)
-
-## Download
-
-**Latest compatibility release: v0.1.8**
-
-[**Download MiraAirdrops-0.1.8.jar**](https://github.com/FiveSOCE/Mira-Airdrops/releases/download/v0.1.8/MiraAirdrops-0.1.8.jar)
-
-[View all releases](https://github.com/FiveSOCE/Mira-Airdrops/releases)
-
-First-party randomized supply-drop events for the Mira Minecraft ecosystem.
 
 ## v0.1.7 event/voucher integration
 
