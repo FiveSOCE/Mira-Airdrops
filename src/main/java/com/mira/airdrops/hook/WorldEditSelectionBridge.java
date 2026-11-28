@@ -19,12 +19,12 @@ public final class WorldEditSelectionBridge implements WorldEditSelectionCapture
             Region region = session.getSelection(selectionWorld);
             return new SelectionBounds(
                     selectionWorld.getName(),
-                    region.getMinimumPoint().x(),
-                    region.getMinimumPoint().y(),
-                    region.getMinimumPoint().z(),
-                    region.getMaximumPoint().x(),
-                    region.getMaximumPoint().y(),
-                    region.getMaximumPoint().z());
+                    region.getMinimumPoint().getBlockX(),
+                    region.getMinimumPoint().getBlockY(),
+                    region.getMinimumPoint().getBlockZ(),
+                    region.getMaximumPoint().getBlockX(),
+                    region.getMaximumPoint().getBlockY(),
+                    region.getMaximumPoint().getBlockZ());
         } catch (IncompleteRegionException ex) {
             return null;
         }
