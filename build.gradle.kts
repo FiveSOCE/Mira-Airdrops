@@ -12,9 +12,9 @@ repositories {
     maven("https://maven.enginehub.org/repo/")
 }
 
-val miraCoreVersion = "0.4.1"
-val miraCoreSha256 = "4a20f538762bb550b4f8c359eb16945eee786ed0741ba60c0dbfc7e07e2249a9"
-val miraCoreJar = layout.projectDirectory.file("libs/MiraCore-$miraCoreVersion.jar").asFile
+val miraCoreVersion = "0.6.1-1.18.2"
+val miraCoreSha256 = "91a1aacad3f1249877afdd5381d83998c33251bf08a30711f2a15c580feaee39"
+val miraCoreJar = layout.projectDirectory.file("libs/MiraCore_1.18.2.jar").asFile
 val miraFactionsVersion = "0.2.18"
 val miraFactionsSha256 = "4bbd2867a00aafffb4f0ded82aba07cac92d3f11a21cf8359289fc8cd2def751"
 val miraFactionsJar = layout.projectDirectory.file("libs/MiraFactions-$miraFactionsVersion.jar").asFile
@@ -38,7 +38,7 @@ fun downloadVerified(url: String, target: File, expectedSha256: String) {
 val downloadMiraDependencies by tasks.registering {
     doLast {
         downloadVerified(
-            "https://github.com/FiveSOCE/Mira-core/releases/download/v$miraCoreVersion/MiraCore-$miraCoreVersion.jar",
+            "https://github.com/FiveSOCE/Mira-core/releases/download/dev-1.18.2/MiraCore_1.18.2.jar",
             miraCoreJar, miraCoreSha256
         )
         downloadVerified(
