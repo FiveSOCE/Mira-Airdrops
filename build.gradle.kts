@@ -15,9 +15,9 @@ repositories {
 val miraCoreVersion = "0.6.1-1.18.2"
 val miraCoreSha256 = "91a1aacad3f1249877afdd5381d83998c33251bf08a30711f2a15c580feaee39"
 val miraCoreJar = layout.projectDirectory.file("libs/MiraCore_1.18.2.jar").asFile
-val miraFactionsVersion = "0.2.18"
-val miraFactionsSha256 = "4bbd2867a00aafffb4f0ded82aba07cac92d3f11a21cf8359289fc8cd2def751"
-val miraFactionsJar = layout.projectDirectory.file("libs/MiraFactions-$miraFactionsVersion.jar").asFile
+val miraFactionsVersion = "0.2.33-1.18.2"
+val miraFactionsSha256 = "f51f8af54dc2a8d18b9f6e7e1bf3a172758639db5d94bc0c010a9974d16569f9"
+val miraFactionsJar = layout.projectDirectory.file("libs/MiraFactions_1.18.2.jar").asFile
 
 fun sha256(file: File): String {
     val digest = MessageDigest.getInstance("SHA-256")
@@ -42,7 +42,7 @@ val downloadMiraDependencies by tasks.registering {
             miraCoreJar, miraCoreSha256
         )
         downloadVerified(
-            "https://github.com/FiveSOCE/Mira-Factions/releases/download/v$miraFactionsVersion/MiraFactions-$miraFactionsVersion.jar",
+            "https://github.com/FiveSOCE/Mira-Factions/releases/download/dev-1.18.2/MiraFactions_1.18.2.jar",
             miraFactionsJar, miraFactionsSha256
         )
     }
