@@ -1,12 +1,14 @@
 
-## Version-specific source branches
+## Downloads and compatibility
 
-- **Modern Paper 1.21.11 and newer:** [main](https://github.com/FiveSOCE/Mira-Airdrops/tree/main) (existing implementation, retained unchanged).
-- **Legacy Paper 1.18.2 / Java 17:** [compat/1.18.2](https://github.com/FiveSOCE/Mira-Airdrops/tree/compat/1.18.2) (migration branch, with an automated compile check).
+| Server target | Java | Final JAR name | Download |
+| --- | --- | --- | --- |
+| **Paper 1.18.2** | 17 | Not published | [Check legacy build artifacts](https://github.com/FiveSOCE/Mira-Airdrops/actions) — no direct release JAR verified |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not published | [Check releases](https://github.com/FiveSOCE/Mira-Airdrops/releases) |
 
-**Important:** The legacy branch explicitly targets the Paper 1.18.2 API, but runtime support and working release downloads are **not yet verified**. Do not substitute the modern JAR for the legacy version. The build workflow must pass and 1.18.2 server testing must be completed before this can be marked a supported release.
+Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
 
-# MiraAirdrops
+[Legacy source](https://github.com/FiveSOCE/Mira-Airdrops/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Airdrops) · [All releases](https://github.com/FiveSOCE/Mira-Airdrops/releases)
 
 ## Download
 
@@ -142,23 +144,6 @@ Alias:
 - `loot.yml` - exact ItemStack loot-pool storage
 - `event-state.yml` - runtime event persistence generated automatically
 
-## Building
-
-The repository builds with Gradle using Java 21.
-
-```bash
-gradle clean test build
-```
-
-Output:
-
-```text
-build/libs/MiraAirdrops-0.1.7.jar
-```
-
-GitHub Actions performs the Java setup, Gradle build/test, artifact upload and release publication.
-
-
 ## v0.1.7 watchdog fix
 
 - MiraFactions 0.2.17 claim/territory lookups no longer call `Location#getChunk()`; claim keys are derived directly from block coordinates.
@@ -189,3 +174,15 @@ GitHub Actions performs the Java setup, Gradle build/test, artifact upload and r
 - No sand block is left behind after a successful landing.
 - Existing Y=110 spawn selection, WarZone/WorldEdit targeting, persistence, reconciliation, and nearest-crate teleport remain intact.
 
+
+## Dependencies and installation
+
+- **Required:** MiraCore; matching Paper version and Java runtime.
+- **Optional integrations:** MiraFactions, WorldEdit.
+- Back up plugin data, remove old JARs, and restart after installing the appropriate release.
+
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `/airdrop` | MiraAirdrops status and administration. |
