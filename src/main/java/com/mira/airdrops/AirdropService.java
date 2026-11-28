@@ -463,7 +463,7 @@ public final class AirdropService {
         List<ItemStack> result = new ArrayList<>();
         for (int i = 0; i < count; i++) {
             if (shuffled.isEmpty()) shuffled.addAll(lootPool.stream().map(ItemStack::clone).toList());
-            result.add(shuffled.removeFirst());
+            result.add(shuffled.remove(0));
         }
         return result;
     }
