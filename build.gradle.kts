@@ -3,7 +3,7 @@ import java.security.MessageDigest
 
 plugins { java }
 
-group = "com.mira"
+group = "com.valkyria"
 version = "0.1.8"
 
 repositories {
@@ -81,4 +81,4 @@ tasks.processResources {
     }
 }
 
-tasks.jar { archiveFileName.set("MiraAirdrops-${project.version}.jar") }
+tasks.jar { archiveFileName.set("ValkyriaAirdrops_1.21.11-26.3.jar") }

@@ -1,22 +1,33 @@
-name: MiraAirdrops
+name: ValkyriaAirdrops
+provides: [MiraAirdrops]
 version: ${version}
-main: com.mira.airdrops.MiraAirdropsPlugin
+main: com.valkyria.airdrops.ValkyriaAirdropsPlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Randomized Warzone/WorldEdit supply-drop events for the Mira ecosystem.
+description: Randomized Warzone/WorldEdit supply-drop events for the Valkyria ecosystem.
 depend: [MiraCore]
 softdepend: [MiraFactions, WorldEdit]
 
 commands:
   airdrop:
-    description: MiraAirdrops status and administration.
+    description: ValkyriaAirdrops status and administration.
     usage: /airdrop [gui|start|cancel|status]
     aliases: [airdrops]
 
 permissions:
   miraairdrops.admin:
-    description: Administer MiraAirdrops.
+    description: Administer ValkyriaAirdrops.
     default: op
   miraairdrops.status:
     description: View current airdrop status.
     default: true
+
+  valkyriaairdrops.admin:
+    default: false
+    children:
+      miraairdrops.admin: true
+
+  valkyriaairdrops.status:
+    default: false
+    children:
+      miraairdrops.status: true

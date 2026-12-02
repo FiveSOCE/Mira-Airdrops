@@ -6,7 +6,7 @@ import com.mira.core.api.ModuleHealth;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MiraAirdropsPlugin extends JavaPlugin {
+public class MiraAirdropsPlugin extends JavaPlugin {
     private MiraCore core;
     private RegionService regions;
     private AirdropService service;
@@ -37,7 +37,7 @@ public final class MiraAirdropsPlugin extends JavaPlugin {
 
         core.modules().setHealth(this, ModuleHealth.HEALTHY,
                 "Randomized Warzone/WorldEdit airdrop events ready");
-        getLogger().info("MiraAirdrops v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("ValkyriaAirdrops v" + getPluginMeta().getVersion() + " enabled.");
     }
 
     public AirdropService service() { return service; }
