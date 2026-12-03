@@ -7,9 +7,9 @@ Randomized Warzone/WorldEdit supply-drop events for the Mira ecosystem.
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraAirdrops_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Airdrops/releases/download/dev-1.18.2/MiraAirdrops_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAirdrops_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Airdrops/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAirdrops_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Airdrops/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaAirdrops_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46888618959](https://github.com/FiveSOCE/Valkyria-Airdrops/actions/runs/46888618959)), source `bc1628cd6bf12a16df574f3a4227c03b21b8945f`. Published JAR SHA-256: `f16822a625ef3b0e09f7a2ee90fbff31ce72f9a41b40d035696e32ad945d144c`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
